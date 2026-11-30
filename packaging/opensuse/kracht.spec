@@ -20,7 +20,7 @@
 %global debug_package %{nil}
 
 Name:           kracht
-Version:        0.4.4
+Version:        0.4.5
 Release:        0
 Summary:        Prelude of helper procedures for Guile Scheme
 License:        MIT
