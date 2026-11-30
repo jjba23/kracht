@@ -20,7 +20,7 @@
 %global debug_package %{nil}
 
 Name:           kracht
-Version:        0.4.5
+Version:        0.4.6
 Release:        0
 Summary:        Prelude of helper procedures for Guile Scheme
 License:        MIT
@@ -80,3 +80,5 @@ VERITAS_TEST_TYPE=unit VERITAS_RUN_BENCHMARKS=false guile -L ./src -L ./test -c 
 %{_libdir}/guile/3.0/site-ccache/kracht
 
 %changelog
+* Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.4.6
+- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
