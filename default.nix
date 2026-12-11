@@ -17,7 +17,7 @@
 
 stdenv.mkDerivation {
   pname = "guile-kracht";
-  version = "0.4.11";
+  version = "0.4.12";
 
   src = ./.;
 
