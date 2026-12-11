@@ -1,7 +1,7 @@
 # kracht
 #
 # SPDX-License-Identifier: MIT
-# Copyright © Josep Bigorra <jjbigorra@gmail.com>
+# Copyright ?? Josep Bigorra <jjbigorra@gmail.com>
 
 # The package of this checkout as it stands.  It is the same derivation as the
 # `guile-kracht' package in nixpkgs -- same phases, same layout under $out --
@@ -17,7 +17,7 @@
 
 stdenv.mkDerivation {
   pname = "guile-kracht";
-  version = "0.4.10";
+  version = "0.4.11";
 
   src = ./.;
 
